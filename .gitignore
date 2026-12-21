@@ -1,0 +1,9 @@
+/target/
+/data/
+/nbproject/private/
+/.idea/
+*.class
+*.log
+.env
+.DS_Store
+Thumbs.db

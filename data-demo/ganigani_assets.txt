@@ -1,0 +1,2 @@
+AS001|ConsultationRoom|Demo Room 1|Available|2
+AS002|Ward|Demo Ward|Available|4

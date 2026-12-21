@@ -1,0 +1,4 @@
+AD001|AdminStaff|Demo Admin|admin@example.com|Demo1234|0000000000
+MM001|MedicalManager|Demo Manager|manager@example.com|Demo1234|0000000000
+DR001|Doctor|Demo Doctor|doctor@example.com|Demo1234|0000000000|General Medicine|-|-
+PT001|Patient|Demo Patient|patient@example.com|Demo1234|0000000000|2000-01-01|-|-

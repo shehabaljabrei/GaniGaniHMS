@@ -1,0 +1,1428 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="0" />
+    <Property name="title" type="java.lang.String" value="Gani Gani Hospital - Doctor" />
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="102" attributes="0">
+        <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+        <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="pnlHeader" min="0" pref="-1" max="32767" attributes="0" />
+            <Component id="lblDoctor" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="pnlSummary" min="0" pref="-1" max="32767" attributes="0" />
+            <Component id="lblContext" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lblVisitDate" min="0" pref="-1" max="32767" attributes="0" />
+            <Component id="tabDoctor" min="0" pref="-1" max="32767" attributes="0" />
+            <Component id="lblStatus" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+        </Group>
+        <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+          <Component id="pnlHeader" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="lblDoctor" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="pnlSummary" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="lblContext" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="lblVisitDate" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="tabDoctor" min="0" pref="470" max="32767" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <Component id="lblStatus" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+          <EmptySpace min="0" pref="0" max="0" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblDoctor">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Doctor" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblContext">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Choose an appointment to start a consultation." />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JTabbedPane" name="tabDoctor">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" />
+      <SubComponents>
+        <Container class="javax.swing.JPanel" name="pnlAppointments">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Appointments" />
+            </Constraint>
+          </Constraints>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblAppointmentsHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="pnlAppointmentFilters" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="scrtblAppointments" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="pnlAppointmentButtons" min="0" pref="-1" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                  <Component id="lblAppointmentsHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlAppointmentFilters" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtblAppointments" min="0" pref="330" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlAppointmentButtons" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="0" pref="4" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblAppointmentsHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Choose a date, status and patient. Completed or cancelled visits can only be viewed." />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtblAppointments">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblAppointments">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="6" rowCount="0">
+                        <Column editable="false" title="ID" type="java.lang.Object" />
+                        <Column editable="false" title="Patient ID" type="java.lang.Object" />
+                        <Column editable="false" title="Patient" type="java.lang.Object" />
+                        <Column editable="false" title="Date" type="java.lang.Object" />
+                        <Column editable="false" title="Time" type="java.lang.Object" />
+                        <Column editable="false" title="Status" type="java.lang.Object" />
+                      </Table>
+                    </Property>
+                    <Property name="rowHeight" type="int" value="27" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlAppointmentButtons">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="btnOpen" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnComplete" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnRefresh" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="btnOpen" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnComplete" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnRefresh" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btnOpen">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Start Consultation" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnOpenActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnComplete">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Complete Consultation" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnCompleteActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnRefresh">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Refresh" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRefreshActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlAppointmentFilters">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="102" attributes="0">
+                    <Component id="lblAppointmentDate" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="spnAppointmentDate" min="-2" pref="150" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="lblAppointmentStatus" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="cmbAppointmentStatus" min="0" pref="-1" max="32767" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="lblPatientSearch" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="txtPatientSearch" min="0" pref="-1" max="32767" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="btnShowAppointments" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="btnToday" min="-2" pref="-1" max="-2" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" attributes="0">
+                    <Component id="lblAppointmentDate" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="spnAppointmentDate" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="lblAppointmentStatus" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="cmbAppointmentStatus" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="lblPatientSearch" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="txtPatientSearch" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="btnShowAppointments" min="-2" pref="-1" max="-2" attributes="0" />
+                    <Component id="btnToday" min="-2" pref="-1" max="-2" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lblAppointmentDate">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Date:" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JSpinner" name="spnAppointmentDate">
+                  <Properties>
+                    <Property name="model" type="javax.swing.SpinnerModel" editor="org.netbeans.modules.form.editors2.SpinnerModelEditor">
+                      <SpinnerModel initial="now" stepSize="5" type="date" />
+                    </Property>
+                    <Property name="editor" type="javax.swing.JSpinner$DefaultEditor" editor="org.netbeans.modules.form.editors.SpinnerEditorEditor">
+                      <SpinnerEditor format="dd/MM/yyyy" type="1" />
+                    </Property>
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lblAppointmentStatus">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Status:" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cmbAppointmentStatus">
+                  <Properties>
+                    <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                      <StringArray count="4">
+                        <StringItem index="0" value="All" />
+                        <StringItem index="1" value="Booked" />
+                        <StringItem index="2" value="Completed" />
+                        <StringItem index="3" value="Cancelled" />
+                      </StringArray>
+                    </Property>
+                  </Properties>
+                  <AuxValues>
+                    <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+                  </AuxValues>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lblPatientSearch">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Search Patient:" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txtPatientSearch" />
+                <Component class="javax.swing.JButton" name="btnShowAppointments">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Search" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnShowAppointmentsActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnToday">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Today" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnTodayActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+        </Container>
+        <Container class="javax.swing.JPanel" name="pnlConsultation">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Consultation" />
+            </Constraint>
+          </Constraints>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblConsultationHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Enter vital signs and notes. Save before issuing a prescription." />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JPanel" name="pnlConsultationButtons">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="btnSaveConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnCompleteVisit" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnRequestTab" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnPrescriptionTab" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnReloadConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnHistory" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="btnSaveConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnCompleteVisit" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnRequestTab" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnPrescriptionTab" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnReloadConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnHistory" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btnSaveConsultation">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Save Consultation" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSaveConsultationActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnReloadConsultation">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Reload Consultation" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnReloadConsultationActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnHistory">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Patient History" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnHistoryActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnPrescriptionTab">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Prescriptions" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnPrescriptionTabActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnRequestTab">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Test Requests" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRequestTabActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnCompleteVisit">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Complete Consultation" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnCompleteActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblHistory">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Your saved consultations" />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtblConsultations">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblConsultations">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="7" rowCount="0">
+                        <Column editable="false" title="ID" type="java.lang.Object" />
+                        <Column editable="false" title="Appointment" type="java.lang.Object" />
+                        <Column editable="false" title="Patient ID" type="java.lang.Object" />
+                        <Column editable="false" title="Saved at" type="java.lang.Object" />
+                        <Column editable="false" title="Temperature" type="java.lang.Object" />
+                        <Column editable="false" title="Pulse" type="java.lang.Object" />
+                        <Column editable="false" title="BP" type="java.lang.Object" />
+                      </Table>
+                    </Property>
+                    <Property name="rowHeight" type="int" value="27" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JButton" name="btnViewConsultation">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="View Record" />
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnViewConsultationActionPerformed" />
+              </Events>
+            </Component>
+            <Container class="javax.swing.JPanel" name="pnlClinicalFields">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" attributes="0">
+                    <Component id="pnlCheckupChoice" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="pnlVitals" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="pnlPressure" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="lblNotes" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="scrtxtNotes" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="lblGrade" min="0" pref="-1" max="32767" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="102" attributes="0">
+                    <Component id="pnlCheckupChoice" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="pnlVitals" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="pnlPressure" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="lblNotes" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="4" max="-2" attributes="0" />
+                    <Component id="scrtxtNotes" min="0" pref="65" max="32767" attributes="0" />
+                    <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+                    <Component id="lblGrade" min="-2" pref="-1" max="-2" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Container class="javax.swing.JPanel" name="pnlCheckupChoice">
+                  <Layout>
+                    <DimensionLayout dim="0">
+                      <Group type="102" attributes="0">
+                        <Component id="lblCheckup" min="-2" pref="-1" max="-2" attributes="0" />
+                        <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                        <Component id="cmbCheckup" min="0" pref="240" max="32767" attributes="0" />
+                      </Group>
+                    </DimensionLayout>
+                    <DimensionLayout dim="1">
+                      <Group type="103" attributes="0">
+                        <Component id="lblCheckup" min="-2" pref="-1" max="-2" attributes="0" />
+                        <Component id="cmbCheckup" min="-2" pref="-1" max="-2" attributes="0" />
+                      </Group>
+                    </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Component class="javax.swing.JLabel" name="lblCheckup">
+                      <Properties>
+                        <Property name="text" type="java.lang.String" value="Check-up type" />
+                      </Properties>
+                    </Component>
+                    <Component class="javax.swing.JComboBox" name="cmbCheckup">
+                      <Properties>
+                        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                          <StringArray count="0" />
+                        </Property>
+                      </Properties>
+                      <AuxValues>
+                        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+                      </AuxValues>
+                    </Component>
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="pnlVitals">
+                  <Layout>
+                    <DimensionLayout dim="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                        <Group type="102" attributes="0">
+                          <Component id="lblTemperature" min="-2" pref="-1" max="-2" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="txtTemperature" min="0" pref="-1" max="32767" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="lblPulse" min="-2" pref="-1" max="-2" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="txtPulse" min="0" pref="-1" max="32767" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                        </Group>
+                      </Group>
+                    </DimensionLayout>
+                    <DimensionLayout dim="1">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                        <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="lblTemperature" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="txtTemperature" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="lblPulse" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="txtPulse" min="-2" pref="-1" max="-2" attributes="0" />
+                        </Group>
+                      </Group>
+                    </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Component class="javax.swing.JLabel" name="lblTemperature">
+                      <Properties>
+                        <Property name="text" type="java.lang.String" value="Temperature (°C)" />
+                      </Properties>
+                    </Component>
+                    <Component class="javax.swing.JTextField" name="txtTemperature" />
+                    <Component class="javax.swing.JLabel" name="lblPulse">
+                      <Properties>
+                        <Property name="text" type="java.lang.String" value="Heart Rate (bpm)" />
+                      </Properties>
+                    </Component>
+                    <Component class="javax.swing.JTextField" name="txtPulse" />
+                  </SubComponents>
+                </Container>
+                <Container class="javax.swing.JPanel" name="pnlPressure">
+                  <Layout>
+                    <DimensionLayout dim="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                        <Group type="102" attributes="0">
+                          <Component id="lblSystolic" min="-2" pref="-1" max="-2" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="txtSystolic" min="0" pref="-1" max="32767" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="lblDiastolic" min="-2" pref="-1" max="-2" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                          <Component id="txtDiastolic" min="0" pref="-1" max="32767" attributes="0" />
+                          <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                        </Group>
+                      </Group>
+                    </DimensionLayout>
+                    <DimensionLayout dim="1">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                        <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="lblSystolic" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="txtSystolic" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="lblDiastolic" min="-2" pref="-1" max="-2" attributes="0" />
+                          <Component id="txtDiastolic" min="-2" pref="-1" max="-2" attributes="0" />
+                        </Group>
+                      </Group>
+                    </DimensionLayout>
+                  </Layout>
+                  <SubComponents>
+                    <Component class="javax.swing.JLabel" name="lblSystolic">
+                      <Properties>
+                        <Property name="text" type="java.lang.String" value="Systolic BP (mmHg)" />
+                      </Properties>
+                    </Component>
+                    <Component class="javax.swing.JTextField" name="txtSystolic" />
+                    <Component class="javax.swing.JLabel" name="lblDiastolic">
+                      <Properties>
+                        <Property name="text" type="java.lang.String" value="Diastolic BP (mmHg)" />
+                      </Properties>
+                    </Component>
+                    <Component class="javax.swing.JTextField" name="txtDiastolic" />
+                  </SubComponents>
+                </Container>
+                <Component class="javax.swing.JLabel" name="lblNotes">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Consultation Notes" />
+                  </Properties>
+                </Component>
+                <Container class="javax.swing.JScrollPane" name="scrtxtNotes">
+                  <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+                  <SubComponents>
+                    <Component class="javax.swing.JTextArea" name="txtNotes">
+                      <Properties>
+                        <Property name="lineWrap" type="boolean" value="true" />
+                        <Property name="wrapStyleWord" type="boolean" value="true" />
+                      </Properties>
+                    </Component>
+                  </SubComponents>
+                </Container>
+                <Component class="javax.swing.JLabel" name="lblGrade">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Vital Status: not saved" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlPreviousVisits">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" attributes="0">
+                    <Component id="lblPatientHistory" min="0" pref="-1" max="32767" attributes="0" />
+                    <Component id="scrtblPatientHistory" min="0" pref="-1" max="32767" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="102" attributes="0">
+                    <Component id="lblPatientHistory" min="-2" pref="-1" max="-2" attributes="0" />
+                    <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    <Component id="scrtblPatientHistory" min="0" pref="220" max="32767" attributes="0" />
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lblPatientHistory">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Previous Visits" />
+                  </Properties>
+                </Component>
+                <Container class="javax.swing.JScrollPane" name="scrtblPatientHistory">
+                  <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+                  <SubComponents>
+                    <Component class="javax.swing.JTable" name="tblPatientHistory">
+                      <Properties>
+                        <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                          <Table columnCount="5" rowCount="0">
+                            <Column editable="false" title="Record ID" type="java.lang.Object" />
+                            <Column editable="false" title="Date" type="java.lang.Object" />
+                            <Column editable="false" title="Doctor ID" type="java.lang.Object" />
+                            <Column editable="false" title="Vital Status" type="java.lang.Object" />
+                            <Column editable="false" title="Notes" type="java.lang.Object" />
+                          </Table>
+                        </Property>
+                        <Property name="rowHeight" type="int" value="27" />
+                      </Properties>
+                    </Component>
+                  </SubComponents>
+                </Container>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" attributes="0">
+                <Component id="lblConsultationHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                <Group type="102" attributes="0">
+                  <Component id="pnlClinicalFields" min="0" pref="610" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+                  <Component id="pnlPreviousVisits" min="0" pref="360" max="32767" attributes="0" />
+                </Group>
+                <Component id="pnlConsultationButtons" min="0" pref="-1" max="32767" attributes="0" />
+                <Component id="lblHistory" min="-2" pref="-1" max="-2" attributes="0" />
+                <Component id="scrtblConsultations" min="0" pref="-1" max="32767" attributes="0" />
+                <Component id="btnViewConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="102" attributes="0">
+                <Component id="lblConsultationHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+                <Group type="103" attributes="0">
+                  <Component id="pnlClinicalFields" min="0" pref="250" max="32767" attributes="0" />
+                  <Component id="pnlPreviousVisits" min="0" pref="250" max="32767" attributes="0" />
+                </Group>
+                <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                <Component id="pnlConsultationButtons" min="-2" pref="-1" max="-2" attributes="0" />
+                <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+                <Component id="lblHistory" min="-2" pref="-1" max="-2" attributes="0" />
+                <EmptySpace min="-2" pref="4" max="-2" attributes="0" />
+                <Component id="scrtblConsultations" min="0" pref="70" max="32767" attributes="0" />
+                <EmptySpace min="-2" pref="6" max="-2" attributes="0" />
+                <Component id="btnViewConsultation" min="-2" pref="-1" max="-2" attributes="0" />
+              </Group>
+            </DimensionLayout>
+          </Layout>
+        </Container>
+        <Container class="javax.swing.JPanel" name="pnlPrescriptions">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Prescriptions" />
+            </Constraint>
+          </Constraints>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblPrescriptionHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="pnlMedicine" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="pnlFrequency" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblInstructions" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="scrtxtInstructions" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="pnlPrescriptionButtons" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="scrtblPrescriptions" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="btnViewPrescription" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                  <Component id="lblPrescriptionHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlMedicine" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlFrequency" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblInstructions" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtxtInstructions" min="0" pref="70" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlPrescriptionButtons" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtblPrescriptions" min="0" pref="180" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="btnViewPrescription" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="0" pref="4" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblPrescriptionHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Select the patient in Appointments and save the consultation first." />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JPanel" name="pnlMedicine">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="lblMedicine" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="txtMedicine" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="lblDosage" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="txtDosage" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="lblMedicine" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="txtMedicine" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="lblDosage" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="txtDosage" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lblMedicine">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Medication" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txtMedicine" />
+                <Component class="javax.swing.JLabel" name="lblDosage">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Dosage" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txtDosage" />
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlFrequency">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="lblFrequency" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="txtFrequency" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="lblDuration" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="txtDuration" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="lblFrequency" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="txtFrequency" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="lblDuration" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="txtDuration" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lblFrequency">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Frequency" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txtFrequency" />
+                <Component class="javax.swing.JLabel" name="lblDuration">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Duration" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JTextField" name="txtDuration" />
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblInstructions">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Instructions" />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtxtInstructions">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTextArea" name="txtInstructions">
+                  <Properties>
+                    <Property name="lineWrap" type="boolean" value="true" />
+                    <Property name="wrapStyleWord" type="boolean" value="true" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlPrescriptionButtons">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="btnIssue" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnClearPrescription" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="btnIssue" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnClearPrescription" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btnIssue">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Issue Prescription" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnIssueActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnClearPrescription">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Clear Fields" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearPrescriptionActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JScrollPane" name="scrtblPrescriptions">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblPrescriptions">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="6" rowCount="0">
+                        <Column editable="false" title="ID" type="java.lang.Object" />
+                        <Column editable="false" title="Appointment" type="java.lang.Object" />
+                        <Column editable="false" title="Patient ID" type="java.lang.Object" />
+                        <Column editable="false" title="Medication" type="java.lang.Object" />
+                        <Column editable="false" title="Dosage" type="java.lang.Object" />
+                        <Column editable="false" title="Issued at" type="java.lang.Object" />
+                      </Table>
+                    </Property>
+                    <Property name="rowHeight" type="int" value="27" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JButton" name="btnViewPrescription">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="View Prescription" />
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnViewPrescriptionActionPerformed" />
+              </Events>
+            </Component>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+        </Container>
+        <Container class="javax.swing.JPanel" name="pnlRequests">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Test Requests" />
+            </Constraint>
+          </Constraints>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblRequestHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="pnlRequestType" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblReason" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="txtReason" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="btnRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="scrtblRequests" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblResult" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="scrtxtResult" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="pnlResultButtons" min="0" pref="-1" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                  <Component id="lblRequestHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlRequestType" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblReason" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="txtReason" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="btnRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtblRequests" min="0" pref="140" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblResult" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtxtResult" min="0" pref="65" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlResultButtons" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="0" pref="4" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblRequestHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Admin allocates new requests. Save results after a facility is assigned." />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JPanel" name="pnlRequestType">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="lblType" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="cmbType" min="0" pref="-1" max="32767" attributes="0" />
+                      <Component id="lblPriority" min="0" pref="-1" max="32767" attributes="0" />
+                      <Component id="cmbPriority" min="0" pref="-1" max="32767" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="lblType" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="cmbType" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="lblPriority" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="cmbPriority" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="lblType">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Request type" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cmbType">
+                  <Properties>
+                    <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                      <StringArray count="3">
+                        <StringItem index="0" value="Lab Test" />
+                        <StringItem index="1" value="X-Ray" />
+                        <StringItem index="2" value="Imaging" />
+                      </StringArray>
+                    </Property>
+                  </Properties>
+                  <AuxValues>
+                    <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+                  </AuxValues>
+                </Component>
+                <Component class="javax.swing.JLabel" name="lblPriority">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Priority:" />
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JComboBox" name="cmbPriority">
+                  <Properties>
+                    <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                      <StringArray count="2">
+                        <StringItem index="0" value="Routine" />
+                        <StringItem index="1" value="Urgent" />
+                      </StringArray>
+                    </Property>
+                  </Properties>
+                  <AuxValues>
+                    <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+                  </AuxValues>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblReason">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Test name / reason / body area" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtReason" />
+            <Component class="javax.swing.JButton" name="btnRequest">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Create Request" />
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRequestActionPerformed" />
+              </Events>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtblRequests">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblRequests">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="8" rowCount="0">
+                        <Column editable="false" title="Request ID" type="java.lang.Object" />
+                        <Column editable="false" title="Patient ID" type="java.lang.Object" />
+                        <Column editable="false" title="Type" type="java.lang.Object" />
+                        <Column editable="false" title="Details" type="java.lang.Object" />
+                        <Column editable="false" title="Priority" type="java.lang.Object" />
+                        <Column editable="false" title="Status" type="java.lang.Object" />
+                        <Column editable="false" title="Date" type="java.lang.Object" />
+                        <Column editable="false" title="Facility" type="java.lang.Object" />
+                      </Table>
+                    </Property>
+                    <Property name="rowHeight" type="int" value="27" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblResult">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Result for the selected request" />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtxtResult">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTextArea" name="txtResult">
+                  <Properties>
+                    <Property name="lineWrap" type="boolean" value="true" />
+                    <Property name="wrapStyleWord" type="boolean" value="true" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Container class="javax.swing.JPanel" name="pnlResultButtons">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="btnRecordResult" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnViewRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnCancelRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="btnRecordResult" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnViewRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnCancelRequest" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btnRecordResult">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Save Result" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRecordResultActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnViewRequest">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="View Request Details" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnViewRequestActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnCancelRequest">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Cancel Pending Request" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnCancelRequestActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+        </Container>
+        <Container class="javax.swing.JPanel" name="pnlProfile">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="My Profile" />
+            </Constraint>
+          </Constraints>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblProfileId" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="lblSpecialty" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="lblName" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="txtName" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblEmail" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="txtEmail" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblPhone" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="txtPhone" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="pnlProfileButtons" min="0" pref="-1" max="32767" attributes="0" />
+                  <Component id="lblProfileHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                  <Component id="lblProfileId" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblSpecialty" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblName" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="txtName" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblEmail" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="txtEmail" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblPhone" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="txtPhone" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="pnlProfileButtons" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="lblProfileHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="0" pref="4" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblProfileId">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Doctor ID: -" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblSpecialty">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Specialty: -" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblName">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Name" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtName" />
+            <Component class="javax.swing.JLabel" name="lblEmail">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Email" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtEmail" />
+            <Component class="javax.swing.JLabel" name="lblPhone">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Phone" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtPhone" />
+            <Container class="javax.swing.JPanel" name="pnlProfileButtons">
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="102" attributes="0">
+                      <Component id="btnSaveProfile" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                      <Component id="btnReloadProfile" min="-2" pref="-1" max="-2" attributes="0" />
+                      <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="btnSaveProfile" min="-2" pref="-1" max="-2" attributes="0" />
+                      <Component id="btnReloadProfile" min="-2" pref="-1" max="-2" attributes="0" />
+                    </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JButton" name="btnSaveProfile">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Update Profile" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSaveProfileActionPerformed" />
+                  </Events>
+                </Component>
+                <Component class="javax.swing.JButton" name="btnReloadProfile">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="Reload Profile" />
+                  </Properties>
+                  <Events>
+                    <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnReloadProfileActionPerformed" />
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="lblProfileHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Your ID, department and specialty are managed by Admin." />
+              </Properties>
+            </Component>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+        </Container>
+        <Container class="javax.swing.JPanel" name="pnlFeedback">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Patient Feedback" />
+            </Constraint>
+          </Constraints>
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblFeedbackHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <Component id="scrtblFeedback" min="0" pref="-1" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+                  <Component id="lblFeedbackHelp" min="-2" pref="-1" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <Component id="scrtblFeedback" min="0" pref="330" max="32767" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+                  <EmptySpace min="0" pref="4" max="32767" attributes="0" />
+                </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lblFeedbackHelp">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Ratings and comments from your completed visits." />
+              </Properties>
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="scrtblFeedback">
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tblFeedback">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="6" rowCount="0">
+                        <Column editable="false" title="ID" type="java.lang.Object" />
+                        <Column editable="false" title="Appointment" type="java.lang.Object" />
+                        <Column editable="false" title="Doctor rating" type="java.lang.Object" />
+                        <Column editable="false" title="Clinic rating" type="java.lang.Object" />
+                        <Column editable="false" title="Comment" type="java.lang.Object" />
+                        <Column editable="false" title="Saved at" type="java.lang.Object" />
+                      </Table>
+                    </Property>
+                    <Property name="rowHeight" type="int" value="27" />
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+                <EmptyBorder bottom="10" left="10" right="10" top="10" />
+              </Border>
+            </Property>
+          </Properties>
+        </Container>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblStatus">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ready" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JPanel" name="pnlSummary">
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <Component id="lblTodayTotal" min="-2" pref="-1" max="-2" attributes="0" />
+            <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+            <Component id="lblTodayCompleted" min="-2" pref="-1" max="-2" attributes="0" />
+            <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+            <Component id="lblTodayBooked" min="-2" pref="-1" max="-2" attributes="0" />
+            <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+            <Component id="lblPendingTests" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" attributes="0">
+            <Component id="lblTodayTotal" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lblTodayCompleted" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lblTodayBooked" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lblPendingTests" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblTodayTotal">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Today's appointments: 0" />
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblTodayCompleted">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Completed today: 0" />
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblTodayBooked">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Booked today: 0" />
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblPendingTests">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Pending tests: 0" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pnlHeader">
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <Component id="lblTitle" min="-2" pref="-1" max="-2" attributes="0" />
+            <EmptySpace min="8" pref="8" max="32767" attributes="0" />
+            <Component id="btnLogout" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" attributes="0">
+            <Component id="lblTitle" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="btnLogout" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblTitle">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Gani Gani Hospital Management System" />
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnLogout">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Logout" />
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnLogoutActionPerformed" />
+          </Events>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblVisitDate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Appointment Date / Time: —" />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
